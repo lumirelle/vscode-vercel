@@ -189,8 +189,8 @@
     "editor.foldBackground": "#f2f2f2", // colors.background_hover
 
     // Error Lens
-    "errorLens.errorBackground": "#ffe5e5", // colors.background_error
-    "errorLens.errorBackgroundLight": "#ffe5e5", // colors.background_error
+    "errorLens.errorBackground": "#ffe6e6", // colors.background_error
+    "errorLens.errorBackgroundLight": "#ffe6e6", // colors.background_error
     "errorLens.errorForeground": "#cb2a2f", // colors.red
     "errorLens.errorForegroundLight": "#cb2a2f", // colors.red
     "errorLens.hintBackground": "#e6e6e6", // colors.background_verbose
@@ -217,7 +217,7 @@
 
     // Diff Editor
     "diffEditor.insertedTextBackground": "#daf6da", // colors.background_diff_add
-    "diffEditor.removedTextBackground": "#ffe5e5", // colors.background_diff_delete
+    "diffEditor.removedTextBackground": "#ffe6e6", // colors.background_diff_delete
 
     // Notification
     "notificationCenterHeader.background": "#ffffff", // colors.background_comparison
