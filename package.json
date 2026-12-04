@@ -7,7 +7,7 @@
   "contributors": [
     "lumirelle <lumirelle@outlook.com>"
   ],
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT",
   "engines": {
     "vscode": "^1.60.0"
