@@ -56,7 +56,7 @@
   "devDependencies": {
     "@vscode/vsce": "^3.9.2"
   },
-  "allowBuilds": {
+  "allowScripts": {
     "@vscode/vsce-sign": true,
     "keytar": true
   }
