@@ -1,6 +1,6 @@
 [tools]
 node = "latest"
-nub = { version = "latest", allow_builds = ["@nubjs/nub"] }
+nub = "latest"
 
 [deps.nub]
 description = 'Automatically install Node.js dependencies via nub.'
