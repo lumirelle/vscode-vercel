@@ -1,0 +1,32 @@
+{
+  "version": 5,
+  "verify": "run `mise run build` and confirm `vsce package` produces the .vsix",
+  "managers": [
+    {
+      "name": "mise",
+      "kind": "toolchain",
+      "detect": ["mise.toml", "mise.lock"],
+      "note": "project-scoped: --no-global keeps this off the machine-global config",
+      "commands": {
+        "check": "mise outdated --no-global --json",
+        "bump": {
+          "default": "mise upgrade --no-global",
+          "major": "mise upgrade --no-global --bump"
+        }
+      }
+    },
+    {
+      "name": "nub",
+      "kind": "package",
+      "detect": ["nub.lock", "packageManager=nub"],
+      "note": "taze is not declared in package.json, so the native nub lane is used; patch and minor are not expressible",
+      "commands": {
+        "check": "nub outdated --json",
+        "bump": {
+          "default": "nub update",
+          "major": "nub update --latest"
+        }
+      }
+    }
+  ]
+}
