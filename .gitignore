@@ -6,7 +6,3 @@
 
 # Node modules
 node_modules/
-
-# Keep skills locally, sync skills with skills-lock.json
-.agents/skills
-.claude/skills
