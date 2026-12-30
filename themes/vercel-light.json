@@ -281,7 +281,7 @@
     "textLink.activeForeground": "#0068d6", // colors.blue
     "textLink.foreground": "#0068d6", // colors.blue
     "textPreformat.foreground": "#171717",
-    "textSeparator.foreground": "#4d4d4d", // colors.secondary
+    "textSeparator.foreground": "#4d4d4d" // colors.secondary
   },
   "tokenColors": [
     {

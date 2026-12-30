@@ -11,6 +11,9 @@ importers:
       '@vscode/vsce':
         specifier: ^4.1.1
         version: 4.1.1
+      prettier:
+        specifier: ^3.10.3
+        version: 3.10.3
 
 packages:
 
@@ -484,6 +487,11 @@ packages:
   powershell-utils@0.2.1:
     resolution: {integrity: sha512-C+y9x90UElAddDZmV4qOx9W53B61PO7cIqWz2dQsWlwswuq4mr8NEwytdGKboYbQlGZ3awrkTeNvcZiZNHnQ8A==}
     engines: {node: '>=20'}
+
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
+    engines: {node: '>=14'}
+    hasBin: true
 
   proper-lockfile@4.1.2:
     resolution: {integrity: sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA==}
@@ -1063,6 +1071,8 @@ snapshots:
   picomatch@4.0.7: {}
 
   powershell-utils@0.2.1: {}
+
+  prettier@3.10.3: {}
 
   proper-lockfile@4.1.2:
     dependencies:
