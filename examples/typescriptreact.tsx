@@ -1,13 +1,13 @@
-import React from "react";
+import React from 'react'
 
-const template = `${JSON.stringify({ something: "else" })}`;
+const template = `${JSON.stringify({ something: 'else' })}`
 
 const Component = () => (
   <>
     <div>Something 1</div>
     <div>Something 2</div>
   </>
-);
+)
 
 export const Main = () => (
   <div>
@@ -15,4 +15,4 @@ export const Main = () => (
     {template}
     <Component />
   </div>
-);
+)

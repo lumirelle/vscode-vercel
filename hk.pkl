@@ -4,7 +4,7 @@ import "hk:/Builtins.pkl"
 
 steps {
   // Code
-  ["prettier"] = Builtins.prettier
+  ["oxfmt"] = Builtins.oxfmt
 
   // Configurations
   ["hk"] = Builtins.hk_validate

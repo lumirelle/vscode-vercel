@@ -1,36 +1,37 @@
 {
   "name": "vscode-vercel-theme",
   "displayName": "VSCode Vercel Theme",
+  "version": "1.0.3",
   "description": "A carefully crafted set of colorschemes based on the Geist design system (https://vercel.com/geist/introduction)",
-  "publisher": "gantoreno",
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "italics",
+    "light",
+    "theme",
+    "vercel"
+  ],
+  "bugs": {
+    "url": "https://github.com/lumirelle/vscode-vercel/issues",
+    "email": "lumirelle@outlook.com"
+  },
+  "license": "MIT",
   "author": "gantoreno",
   "contributors": [
     "lumirelle <lumirelle@outlook.com>"
-  ],
-  "version": "1.0.3",
-  "license": "MIT",
-  "engines": {
-    "vscode": "^1.60.0"
-  },
-  "categories": [
-    "Themes"
   ],
   "repository": {
     "type": "git",
     "url": "https://github.com/lumirelle/vscode-vercel.git"
   },
-  "bugs": {
-    "url": "https://github.com/lumirelle/vscode-vercel/issues",
-    "email": "lumirelle@outlook.com"
+  "publisher": "gantoreno",
+  "devDependencies": {
+    "@lumirelle/code-style": "^0.2.0-beta.10",
+    "@vscode/vsce": "^4.1.1",
+    "oxfmt": "^0.84.0"
   },
-  "keywords": [
-    "theme",
-    "vercel",
-    "dark",
-    "light",
-    "italics"
-  ],
-  "icon": "assets/icon.png",
   "contributes": {
     "themes": [
       {
@@ -45,8 +46,8 @@
       }
     ]
   },
-  "devDependencies": {
-    "@vscode/vsce": "^4.1.1",
-    "prettier": "^3.10.3"
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.60.0"
   }
 }

@@ -5,4 +5,11 @@ vsc-extension-quickstart.md
 .claude/**
 .agents/**
 hk.pkl
-.prettierignore
+oxfmt.config.mts
+aube-lock.yaml
+aube-workspace.yaml
+mise.lock
+mise.toml
+.github/workflows/**
+.github/vercel.png
+examples/**

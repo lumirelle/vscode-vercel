@@ -1,13 +1,13 @@
-import React, { Component } from "react";
+import React, { Component } from 'react'
 
 class App extends Component {
   state = {
-    title: "Vercel",
+    title: 'Vercel',
     description: "Vercel's (unofficial) colorscheme",
-  };
+  }
 
   render() {
-    const { title, description } = this.state;
+    const { title, description } = this.state
 
     return (
       <div className="App">
@@ -15,8 +15,8 @@ class App extends Component {
         <hr />
         <p>{description}</p>
       </div>
-    );
+    )
   }
 }
 
-export default App;
+export default App

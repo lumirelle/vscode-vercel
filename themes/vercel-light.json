@@ -297,23 +297,13 @@
       }
     },
     {
-      "scope": [
-        "constant",
-        "entity.name.constant",
-        "variable.other.constant",
-        "variable.language",
-        "entity"
-      ],
+      "scope": ["constant", "entity.name.constant", "variable.other.constant", "variable.language", "entity"],
       "settings": {
         "foreground": "#0068d6" // colors.blue
       }
     },
     {
-      "scope": [
-        "entity.name",
-        "meta.export.default",
-        "meta.definition.variable"
-      ],
+      "scope": ["entity.name", "meta.export.default", "meta.definition.variable"],
       "settings": {
         "foreground": "#0068d6" // colors.blue
       }
@@ -372,11 +362,7 @@
       }
     },
     {
-      "scope": [
-        "storage.modifier.package",
-        "storage.modifier.import",
-        "storage.type.java"
-      ],
+      "scope": ["storage.modifier.package", "storage.modifier.import", "storage.type.java"],
       "settings": {
         "foreground": "#171717" // colors.foreground
       }
@@ -399,11 +385,7 @@
       }
     },
     {
-      "scope": [
-        "support.type.object.module",
-        "variable.other.object",
-        "support.type.property-name.css"
-      ],
+      "scope": ["support.type.object.module", "variable.other.object", "support.type.property-name.css"],
       "settings": {
         "foreground": "#0068d6" // colors.blue
       }
@@ -556,21 +538,13 @@
       }
     },
     {
-      "scope": [
-        "markup.deleted",
-        "meta.diff.header.from-file",
-        "punctuation.definition.deleted"
-      ],
+      "scope": ["markup.deleted", "meta.diff.header.from-file", "punctuation.definition.deleted"],
       "settings": {
         "foreground": "#bd2864" // colors.pink
       }
     },
     {
-      "scope": [
-        "markup.inserted",
-        "meta.diff.header.to-file",
-        "punctuation.definition.inserted"
-      ],
+      "scope": ["markup.inserted", "meta.diff.header.to-file", "punctuation.definition.inserted"],
       "settings": {
         "foreground": "#0068d6" // colors.blue
       }
